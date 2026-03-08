@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رحالة - استكشف جمال الطبيعة</title>
+    <!-- أيقونة الموقع -->
+    <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/000000/worldwide-location.png">
+    <!-- خطوط Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- ملف التنسيقات -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-globe-asia"></i> رحالة
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#destinations">الوجهات</a></li>
+                <li><a href="#gallery">معرض الصور</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي (Hero) -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>اكتشف جمال الطبيعة في كل مكان</h1>
+            <p>انطلق في مغامرة لا تُنسى واستكشف أروع المناظر الطبيعية حول العالم</p>
+            <a href="#destinations" class="btn btn-primary">ابدأ الرحلة</a>
+        </div>
+    </section>
+
+    <!-- قسم الوجهات المميزة -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <h2 class="section-title">أفضل الوجهات السياحية</h2>
+            <p class="section-subtitle">اختر وجهتك القادمة واستعد لتجربة فريدة</p>
+            
+            <div class="destinations-grid" id="destinationsGrid">
+                <!-- سيتم إدراج البطاقات عبر JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم معرض الصور -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">معرض الصور</h2>
+            <p class="section-subtitle">لقطات ساحرة من جميع أنحاء العالم</p>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="طبيعة">طبيعة</button>
+                <button class="filter-btn" data-filter="مدن">مدن</button>
+                <button class="filter-btn" data-filter="شواطئ">شواطئ</button>
+                <button class="filter-btn" data-filter="جبال">جبال</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- سيتم إدراج الصور عبر JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-label">وجهة سياحية</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-camera-retro"></i>
+                    <span class="stat-number" data-target="200">0</span>
+                    <span class="stat-label">صورة طبيعية</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <span class="stat-number" data-target="15000">0</span>
+                    <span class="stat-label">زائر سنوياً</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <span class="stat-number" data-target="4.9">0</span>
+                    <span class="stat-label">تقييم الزوار</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <p class="section-subtitle">للاستفسارات والحجوزات، لا تتردد في الاتصال بنا</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>الهاتف</h3>
+                        <p>+123 456 7890</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>البريد الإلكتروني</h3>
+                        <p>info@rahhala.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>العنوان</h3>
+                        <p>القاهرة، مصر</p>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="الاسم" required>
+                    <input type="email" placeholder="البريد الإلكتروني" required>
+                    <textarea rows="5" placeholder="رسالتك..." required></textarea>
+                    <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>عن رحالة</h3>
+                    <p>موقع متخصص في عرض أجمل الوجهات السياحية والمناظر الطبيعية حول العالم، نساعدك على اختيار وجهتك القادمة.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#destinations">الوجهات</a></li>
+                        <li><a href="#gallery">معرض الصور</a></li>
+                        <li><a href="#contact">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تابعنا</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2025 رحالة | تصميم وبرمجة: [اسمك]</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ملف JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
